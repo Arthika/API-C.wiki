@@ -2,8 +2,11 @@ Welcome to the API-C wiki!
 
 ### Functions:
 void strategyInit ()
+
 void strategy ()
+
 void strategyFinish ()
+
 idtype strategyId ()
 uint16 numberOfPrimeBrokers ()
 idtype primeBrokerId (uint16 pbIndex)
