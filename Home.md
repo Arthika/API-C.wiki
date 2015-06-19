@@ -1,6 +1,8 @@
 Welcome to the API-C wiki!
 
 ### Function list:
+| returned value | Function |
+-----------------------------
 |void | strategyInit ( ) |   
 |void |strategy ( )  |
 |void |strategyFinish ( ) | 
