@@ -1,11 +1,11 @@
 Welcome to the API-C wiki!
 
 ### Function list:
-void strategyInit ( )    
-void strategy ( )  
-void strategyFinish ( )  
-idtype strategyId ( )  
-uint16 numberOfPrimeBrokers ( )  
+|void | strategyInit ( ) |   
+|void |strategy ( )  |
+|void |strategyFinish ( ) | 
+|idtype | strategyId ( )  |
+|uint16  |numberOfPrimeBrokers ( )  |
 idtype primeBrokerId (uint16 pbIndex)  
 uint16 primeBrokerIndex (idtype pbId)  
 int32 primeBrokerNameFromId (idtype pbId, char *name)  
