@@ -2,9 +2,12 @@ Welcome to the API-C wiki!
 
 ### Function list:
 
+** Strategy initialisation, launch and finishing:**
 void  strategyInit ( )    
 void strategy ( )  
 void strategyFinish ( )  
+
+** Info: **
 idtype  strategyId ( )  
 uint16  numberOfPrimeBrokers ( )  
 idtype primeBrokerId (uint16 pbIndex)  
@@ -23,6 +26,8 @@ idtype venueForTradingInterfaceIndex (uint16 tiIndex)
 idtype venueForTradingInterfaceId (idtype tiId)  
 idtype venueTypeForTradingInterfaceIndex (uint16 tiIndex)  
 idtype venueTypeForTradingInterfaceId (idtype tiId)  
+
+** Prices: **
 int32 topOfBookSortedAskPrices (idtype security, uint32 *priceList, uint32 *liquidityList, idtype *tiIdList, int32 *tiIndexList)  
 int32 topOfBookSortedBidPrices (idtype security, uint32 *priceList, uint32 *liquidityList, idtype *tiIdList, int32 *tiIndexList)  
 int32 fbdSortedBidPrices (idtype security, idtype tiId, uint32 *priceList, uint32 *liquidityList, idtype *quoteList)  
@@ -41,7 +46,8 @@ uint32 changeSortingAsk (uint16 security)
 uint32 changeSortingBid (uint16 security)  
 number changeSecurityPrice (uint16 security)  
 number changeAssetPrice (uint16 asset)  
-number changeAccounting (idtype pbIndex)  
+number changeAccounting (idtype pbIndex)   
+** Accounting 
 number equity (idtype pbIndex)  
 number usedMargin (idtype pbIndex)  
 number reservedMargin (idtype pbIndex)  
