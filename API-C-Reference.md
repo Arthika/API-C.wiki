@@ -1,6 +1,5 @@
-Welcome to the API-C wiki!
 
-### Function list:
+## Function list:
 
 ** Strategy initialisation, launch and finishing:**
 void  strategyInit ( )    
